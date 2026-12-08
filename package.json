@@ -2,16 +2,39 @@
   "name": "match-engine",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --hostname 127.0.0.1",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start --hostname 127.0.0.1",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "embeddings:generate": "node --conditions=react-server --env-file-if-exists=.env.local scripts/generate-embeddings.mts",
+    "demo:provision": "node --conditions=react-server --env-file=.env.local scripts/provision-demo.mts",
+    "test": "node --conditions=react-server --test tests/*.test.mts",
+    "jobs:sync": "node --conditions=react-server --env-file-if-exists=.env.local scripts/sync-jobs.mts",
+    "eval:retrieval": "node --conditions=react-server --env-file-if-exists=.env.local scripts/eval-retrieval.mts",
+    "eval:agent": "node --conditions=react-server --env-file-if-exists=.env.local scripts/eval-agent.mts",
+    "workspace:access": "node --env-file=.env.local scripts/workspace-access.mts"
   },
   "dependencies": {
+    "@ai-sdk/google": "^4.0.133",
+    "@supabase/supabase-js": "^2.120.0",
+    "ai": "^7.1.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "entities": "^9.0.0",
+    "geist": "^1.9.2",
+    "htmlparser2": "^12.0.0",
+    "lucide-react": "^1.88.0",
     "next": "16.5.0",
+    "radix-ui": "^1.8.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3",
+    "server-only": "^0.0.1",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "benchmark": "synthetic-v1",
+  "createdAt": "2026-12-07T07:59:20.316Z",
+  "model": "gemini-3.1-flash-lite",
+  "cases": [
+    {
+      "id": "unknown-pay",
+      "message": "What salary is published for listing 8a5845ef-3416-4346-986f-fa5705ab0352?",
+      "tools": [
+        "getJobDetails"
+      ],
+      "refs": [
+        "acre-02"
+      ],
+      "count": 1,
+      "phrases": [
+        "USD 135000",
+        "upper bound not published"
+      ]
+    },
+    {
+      "id": "compare",
+      "message": "Compare listings 573001eb-bc6d-4abd-a0b5-67e1c51c0b10 and 9e1681e3-1543-4d86-9372-6e2a41dbe770 including salary and graduation years.",
+      "tools": [
+        "compareJobs"
+      ],
+      "refs": [
+        "silt-01",
+        "birch-02"
+      ],
+      "count": 2,
+      "phrases": [
+        "INR 900000",
+        "SGD 30000",
+        "2025",
+        "2028"
+      ]
+    },
+    {
+      "id": "follow-up",
+      "history": [
+        {
+          "role": "user",
+          "content": "Find backend jobs for 2027 graduates. I prefer Python."
+        }
+      ],
+      "message": "Keep my requirements and preference, but only show remote opportunities now.",
+      "tools": [
+        "searchJobs"
+      ],
+      "refs": [],
+      "count": 0,
+      "filters": {
+        "workMode": "remote",
+        "graduationYear": 2027
+      },
+      "preferences": {
+        "preferredSkills": [
+          "Python"
+        ]
+      },
+      "phrases": [
+        "No current listings"
+      ]
+    },
+    {
+      "id": "skills",
+      "message": "Find jobs requiring Rust. I prefer TypeScript.",
+      "tools": [
+        "searchJobs"
+      ],
+      "refs": [
+        "acre-02",
+        "loom-01"
+      ],
+      "count": 1,
+      "filters": {
+        "requiredSkills": [
+          "Rust"
+        ]
+      },
+      "preferences": {
+        "preferredSkills": [
+          "TypeScript"
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "unknown-pay",
+      "status": "pass",
+      "checks": {
+        "tools": true,
+        "hard": true,
+        "soft": true,
+        "grounded": true,
+        "facts": true,
+        "bounded": true
+      },
+      "refs": [
+        "acre-02"
+      ],
+      "answer": "Senior SDK Engineer at Velvet Acre Labs (synthetic demo listing). Published annual salary: USD 135000 or more (upper bound not published).",
+      "filters": {},
+      "preferences": {},
+      "tools": [
+        {
+          "name": "getJobDetails",
+          "durationMs": 374,
+          "count": 1,
+          "status": "ok"
+        }
+      ],
+      "catalogToolCalls": 1,
+      "elapsedMs": 11473.8267,
+      "nonToolMs": 11099.8267,
+      "usage": {
+        "inputTokens": 723,
+        "outputTokens": 106,
+        "totalTokens": 829
+      },
+      "estimatedUsd": null
+    },
+    {
+      "id": "compare",
+      "status": "pass",
+      "checks": {
+        "tools": true,
+        "hard": true,
+        "soft": true,
+        "grounded": true,
+        "facts": true,
+        "bounded": true
+      },
+      "refs": [
+        "silt-01",
+        "birch-02"
+      ],
+      "answer": "Graduate Backend Engineer at Silt Orchard (synthetic demo listing). Published annual salary: INR 900000–1400000. Listed skills: Python, FastAPI, PostgreSQL. Years of experience: 0–1. Graduation-year eligibility: 2025–2027. Work mode: hybrid. Location: Pune, IN.\n\nBackend Engineering Intern at Birch Sextant (synthetic demo listing). Published annual salary: SGD 30000–39000. Listed skills: Python, SQL, Git. Years of experience: 0–1. Graduation-year eligibility: 2027–2028. Work mode: onsite. Location: Singapore, SG.",
+      "filters": {},
+      "preferences": {},
+      "tools": [
+        {
+          "name": "compareJobs",
+          "durationMs": 297,
+          "count": 2,
+          "status": "ok"
+        }
+      ],
+      "catalogToolCalls": 1,
+      "elapsedMs": 2560.6185000000005,
+      "nonToolMs": 2263.6185000000005,
+      "usage": {
+        "inputTokens": 848,
+        "outputTokens": 199,
+        "totalTokens": 1047
+      },
+      "estimatedUsd": null
+    },
+    {
+      "id": "follow-up",
+      "status": "pass",
+      "checks": {
+        "tools": true,
+        "hard": true,
+        "soft": true,
+        "grounded": true,
+        "facts": true,
+        "bounded": true
+      },
+      "refs": [],
+      "answer": "No current listings matched the applied search. You can change a requirement and search again.",
+      "filters": {
+        "graduationYear": 2027,
+        "workMode": "remote"
+      },
+      "preferences": {
+        "preferredSkills": [
+          "Python"
+        ]
+      },
+      "tools": [
+        {
+          "name": "searchJobs",
+          "durationMs": 1128,
+          "count": 0,
+          "status": "ok"
+        }
+      ],
+      "catalogToolCalls": 1,
+      "elapsedMs": 47751.8585,
+      "nonToolMs": 46623.8585,
+      "usage": {
+        "inputTokens": 1019,
+        "outputTokens": 133,
+        "totalTokens": 1152
+      },
+      "estimatedUsd": null
+    },
+    {
+      "id": "skills",
+      "status": "pass",
+      "checks": {
+        "tools": true,
+        "hard": true,
+        "soft": true,
+        "grounded": true,
+        "facts": true,
+        "bounded": true
+      },
+      "refs": [
+        "acre-02",
+        "loom-01"
+      ],
+      "answer": "Senior SDK Engineer at Velvet Acre Labs (synthetic demo listing). Work mode: remote. Location: Distributed. Listed skills: Rust, WebAssembly, TypeScript.\n\nDistributed Systems Engineer at Quarry Loom (synthetic demo listing). Work mode: hybrid. Location: Berlin, DE. Listed skills: Rust, Raft, Linux.",
+      "filters": {
+        "requiredSkills": [
+          "Rust"
+        ]
+      },
+      "preferences": {
+        "preferredSkills": [
+          "TypeScript"
+        ]
+      },
+      "tools": [
+        {
+          "name": "searchJobs",
+          "durationMs": 797,
+          "count": 2,
+          "status": "ok"
+        }
+      ],
+      "catalogToolCalls": 1,
+      "elapsedMs": 4770.096900000004,
+      "nonToolMs": 3973.096900000004,
+      "usage": {
+        "inputTokens": 2217,
+        "outputTokens": 188,
+        "totalTokens": 2405
+      },
+      "estimatedUsd": null
+    }
+  ],
+  "pricing": {},
+  "elapsedMs": {
+    "n": 4,
+    "median": 8121.961800000002,
+    "p95": 47751.8585
+  },
+  "nonToolMs": {
+    "n": 4,
+    "median": 7536.461800000002,
+    "p95": 46623.8585
+  }
+}

@@ -1,0 +1,899 @@
+{
+  "schemaVersion": 1,
+  "benchmark": "synthetic-v1",
+  "createdAt": "2026-12-07T07:56:58.622Z",
+  "cases": [
+    {
+      "id": "audio",
+      "category": "exact",
+      "query": "Audio DSP Engineer",
+      "reason": "Only the intercom role designs audio filters.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "reed-01": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "ledger",
+      "category": "paraphrase",
+      "query": "Prevent duplicate money transfers when customers retry",
+      "reason": "Retry-safe payouts and reconciliation.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "rivet-01": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "access",
+      "category": "paraphrase",
+      "query": "Help blind authors navigate an editor without a mouse",
+      "reason": "Screen reader editor is direct. Accessible form errors are adjacent.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "echo-02": 1,
+        "lantern-01": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "rust",
+      "category": "skill",
+      "query": "Rust",
+      "reason": "Both require Rust.",
+      "filters": {
+        "requiredSkills": [
+          "Rust"
+        ]
+      },
+      "preferences": {},
+      "eligible": [
+        "loom-01",
+        "acre-02"
+      ],
+      "grades": {
+        "loom-01": 3,
+        "acre-02": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "grad",
+      "category": "graduation",
+      "query": "backend",
+      "reason": "Graduate API and timetable backend roles admit 2027.",
+      "filters": {
+        "graduationYear": 2027
+      },
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "moss-02",
+        "tidal-02",
+        "birch-02"
+      ],
+      "grades": {
+        "silt-01": 3,
+        "birch-02": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "junior",
+      "category": "experience",
+      "query": "API",
+      "reason": "Zero years accepted. API development preferred to feed validation.",
+      "filters": {
+        "experienceYears": 0
+      },
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "moss-02",
+        "ferry-01",
+        "echo-02",
+        "tidal-02",
+        "birch-02"
+      ],
+      "grades": {
+        "birch-02": 1,
+        "silt-01": 3,
+        "ferry-01": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "dollars",
+      "category": "salary",
+      "query": "reliability",
+      "reason": "SRE is direct. Index freshness is adjacent. Only explicit USD floors qualify.",
+      "filters": {
+        "minSalary": 140000,
+        "currency": "USD"
+      },
+      "preferences": {},
+      "eligible": [
+        "rivet-02",
+        "echo-01"
+      ],
+      "grades": {
+        "echo-01": 1,
+        "rivet-02": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "remote",
+      "category": "remote",
+      "query": "infrastructure",
+      "reason": "Remote SRE, platform and DB reliability are direct. CLI tooling is adjacent.",
+      "filters": {
+        "workMode": "remote"
+      },
+      "preferences": {},
+      "eligible": [
+        "lantern-01",
+        "loom-02",
+        "rivet-02",
+        "fern-02",
+        "ferry-02",
+        "felt-01",
+        "cobalt-01",
+        "acre-02"
+      ],
+      "grades": {
+        "loom-02": 1,
+        "rivet-02": 3,
+        "ferry-02": 3,
+        "felt-01": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "pune",
+      "category": "location",
+      "query": "engineer",
+      "reason": "Both seed roles based in Pune.",
+      "filters": {
+        "location": "Pune"
+      },
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02"
+      ],
+      "grades": {
+        "silt-01": 3,
+        "silt-02": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "node",
+      "category": "exclusion",
+      "query": "full stack",
+      "reason": "Only Node role and no Java.",
+      "filters": {
+        "requiredSkills": [
+          "Node.js"
+        ],
+        "excludedSkills": [
+          "Java"
+        ]
+      },
+      "preferences": {},
+      "eligible": [
+        "cobalt-02"
+      ],
+      "grades": {
+        "cobalt-02": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "catalog",
+      "category": "ambiguous",
+      "query": "catalog",
+      "reason": "Merchant indexing and museum catalog corrections both fit. Collection warehouse is adjacent.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "fern-01": 1,
+        "echo-01": 3,
+        "fern-02": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "platform",
+      "category": "personalized",
+      "query": "platform engineer",
+      "reason": "Platform roles are relevant. Terraform preference favors preview infrastructure.",
+      "filters": {},
+      "preferences": {
+        "preferredSkills": [
+          "Terraform"
+        ]
+      },
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "birch-01": 1,
+        "fern-01": 1,
+        "ferry-02": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "moon",
+      "category": "zero",
+      "query": "backend",
+      "reason": "No roles meet this INR floor.",
+      "filters": {
+        "currency": "INR",
+        "minSalary": 9000000
+      },
+      "preferences": {},
+      "eligible": [],
+      "grades": {},
+      "split": "development"
+    },
+    {
+      "id": "expiry",
+      "category": "zero",
+      "query": "automation",
+      "reason": "Only pytest role is expired.",
+      "filters": {
+        "requiredSkills": [
+          "pytest"
+        ]
+      },
+      "preferences": {},
+      "eligible": [],
+      "grades": {},
+      "split": "development"
+    },
+    {
+      "id": "radio",
+      "category": "paraphrase",
+      "query": "Recover a disconnected wireless accessory during setup",
+      "reason": "Mobile BLE setup handles interrupted transfers.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "reed-02": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "flood",
+      "category": "paraphrase",
+      "query": "Track inundated land parcels from orbit",
+      "reason": "Satellite joins are direct. Flood map UI also fits.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "moss-02": 1,
+        "moss-01": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "sql",
+      "category": "skill",
+      "query": "data models",
+      "reason": "Both explicitly use dbt.",
+      "filters": {
+        "requiredSkills": [
+          "dbt"
+        ]
+      },
+      "preferences": {},
+      "eligible": [
+        "fern-01",
+        "tidal-02"
+      ],
+      "grades": {
+        "fern-01": 3,
+        "tidal-02": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "phone",
+      "category": "exact",
+      "query": "Frontend Performance Engineer",
+      "reason": "Title and rendering performance align.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "cobalt-01": 3
+      },
+      "split": "development"
+    },
+    {
+      "id": "replay",
+      "category": "paraphrase",
+      "query": "Reprocess late boat positions without counting a trip twice",
+      "reason": "Ferry event replay is direct. Weather API also handles late telemetry.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "silt-01": 1,
+        "tidal-01": 3
+      },
+      "split": "held-out"
+    },
+    {
+      "id": "consensus",
+      "category": "paraphrase",
+      "query": "Keep replicas consistent when the leader disappears",
+      "reason": "Raft partitions directly fit. Replica recovery is adjacent.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "felt-01": 1,
+        "loom-01": 3
+      },
+      "split": "held-out"
+    },
+    {
+      "id": "canada",
+      "category": "remote",
+      "query": "remote database",
+      "reason": "DB reliability explicitly accepts Canadian remote workers.",
+      "filters": {
+        "country": "CA",
+        "workMode": "remote"
+      },
+      "preferences": {},
+      "eligible": [
+        "lantern-01",
+        "felt-01"
+      ],
+      "grades": {
+        "felt-01": 3
+      },
+      "split": "held-out"
+    },
+    {
+      "id": "react",
+      "category": "skill",
+      "query": "React",
+      "reason": "Three listings explicitly require React.",
+      "filters": {
+        "requiredSkills": [
+          "React"
+        ]
+      },
+      "preferences": {},
+      "eligible": [
+        "lantern-01",
+        "moss-02",
+        "echo-02"
+      ],
+      "grades": {
+        "lantern-01": 3,
+        "moss-02": 3,
+        "echo-02": 3
+      },
+      "split": "held-out"
+    },
+    {
+      "id": "intern",
+      "category": "graduation",
+      "query": "intern",
+      "reason": "Only backend internship admits 2028.",
+      "filters": {
+        "graduationYear": 2028
+      },
+      "preferences": {},
+      "eligible": [
+        "birch-02"
+      ],
+      "grades": {
+        "birch-02": 3
+      },
+      "split": "held-out"
+    },
+    {
+      "id": "staff",
+      "category": "salary",
+      "query": "reliability",
+      "reason": "Only the staff SRE meets the floor.",
+      "filters": {
+        "currency": "USD",
+        "minSalary": 170000
+      },
+      "preferences": {},
+      "eligible": [
+        "rivet-02"
+      ],
+      "grades": {
+        "rivet-02": 3
+      },
+      "split": "held-out"
+    },
+    {
+      "id": "virtual",
+      "category": "exact",
+      "query": "Simulation Engineer",
+      "reason": "Virtual warehouse trace generation.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "cairn-02": 3
+      },
+      "split": "held-out"
+    },
+    {
+      "id": "types",
+      "category": "personalized",
+      "query": "frontend",
+      "reason": "Frontend titles and TypeScript preferred. Graduate web and maps also build UIs.",
+      "filters": {},
+      "preferences": {
+        "preferredRoles": [
+          "Frontend"
+        ],
+        "preferredSkills": [
+          "TypeScript"
+        ]
+      },
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "moss-02": 1,
+        "echo-02": 1,
+        "lantern-01": 3,
+        "cobalt-01": 3
+      },
+      "split": "held-out"
+    },
+    {
+      "id": "remotegrad",
+      "category": "zero",
+      "query": "graduate",
+      "reason": "No remote listing publishes a range covering 2027.",
+      "filters": {
+        "graduationYear": 2027,
+        "workMode": "remote"
+      },
+      "preferences": {},
+      "eligible": [],
+      "grades": {},
+      "split": "held-out"
+    },
+    {
+      "id": "warehouse",
+      "category": "ambiguous",
+      "query": "warehouse",
+      "reason": "Data warehousing and simulated physical warehouses both fit.",
+      "filters": {},
+      "preferences": {},
+      "eligible": [
+        "silt-01",
+        "silt-02",
+        "lantern-01",
+        "lantern-02",
+        "loom-01",
+        "loom-02",
+        "moss-01",
+        "moss-02",
+        "rivet-01",
+        "rivet-02",
+        "reed-01",
+        "reed-02",
+        "fern-01",
+        "fern-02",
+        "prism-01",
+        "ferry-01",
+        "ferry-02",
+        "echo-01",
+        "echo-02",
+        "cairn-01",
+        "cairn-02",
+        "felt-01",
+        "felt-02",
+        "tidal-01",
+        "tidal-02",
+        "cobalt-01",
+        "cobalt-02",
+        "birch-01",
+        "birch-02",
+        "acre-02"
+      ],
+      "grades": {
+        "fern-01": 3,
+        "cairn-02": 3
+      },
+      "split": "held-out"
+    }
+  ],
+  "status": "blocked",
+  "reason": "Synthetic corpus unavailable"
+}
